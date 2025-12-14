@@ -1,0 +1,7 @@
+{
+  "name": "Vaani - Universal AI Agent",
+  "description": "A multilingual, adaptive voice conversational AI agent for Indian contexts (HR, Education, Health).",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
